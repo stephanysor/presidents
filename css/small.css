@@ -1,0 +1,51 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;}
+
+/*  apply a natural box layout model to all elements  */
+* { -moz-box-sizing: border-box; -webkit-box-sizing: border-box; box-sizing: border-box;}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #D5C2A2;
+  font-family: "Quintessential", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #172639;
+}
+
+header{
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+#cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+#cards figure{
+    margin: 0;
+    padding: 10px;
+    flex-basis: 96%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+#cards img{
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+figcaption {
+    padding: 5px 0;
+    font-family: "Playfair Display", serif;
+    font-weight: normal;
+}
+
