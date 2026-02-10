@@ -1,7 +1,7 @@
 import { presidents } from '../data/presidents.js'
 console.log(presidents)
 
-const pathStart = "//www.loc.gov/static/portals/free-to-use/public-domain/presidential-portraits/"
+const pathStart = "//resources.dgmuvu.com/presidents/"
 const myTarget = document.querySelector('#cards')
 
 for (let x = 0; x < presidents.length; x++) {
@@ -13,6 +13,8 @@ for (let x = 0; x < presidents.length; x++) {
 let myImage = document.createElement('img')
  myImage.setAttribute("src",pathStart+presidents[x].photo)
  myImage.setAttribute("alt",presidents[x].name)
+ console.log(pathStart + presidents[x].photo)
+
 
 let myCaption = document.createElement('figcaption')
 myCaption.innerHTML = `Served from ${presidents[x].took_office} to ${presidents[x].left_office} <br>Lived from ${presidents[x].born}  to ${presidents[x].died} <br> Party: ${presidents[x].party}`
